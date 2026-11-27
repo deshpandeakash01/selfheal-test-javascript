@@ -1,0 +1,13 @@
+{
+  "name": "selfheal-test-js",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Test repository for the self-healing CI agent",
+  "scripts": {
+    "lint": "eslint .",
+    "test": "node --test"
+  },
+  "devDependencies": {
+    "eslint": "10.15.0"
+  }
+}
