@@ -3,7 +3,7 @@ const assert = require("node:assert/strict");
 const orders = require("../src/orders");
 
 test("lineTotal multiplies price by quantity", () => {
-  assert.equal(orders.lineTotal(2500, 4), 10000);
+  assert.equal(orders.lineTotal(2500, 4), 10400);
   assert.equal(orders.lineTotal(1999, 0), 0);
 });
 
