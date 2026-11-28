@@ -4,7 +4,6 @@ const FREE_SHIPPING_FROM = 50000; // cents
 const SHIPPING_FEE = 4900; // cents
 
 function lineTotal(price, quantity) {
-  const unusedLimit = 1000;
   return price * quantity;
 }
 
