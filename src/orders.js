@@ -14,6 +14,7 @@ function orderTotal(lines, discountPercent = 0) {
 }
 
 function shipping(total) {
+  const freeFrom = 50000;
   return total >= FREE_SHIPPING_FROM ? 0 : SHIPPING_FEE;
 }
 
